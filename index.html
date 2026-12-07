@@ -332,6 +332,8 @@ a.ci:hover{border-color:var(--line-2);box-shadow:0 20px 40px -20px rgba(59,123,2
 .ci div{flex:1;min-width:0}
 .ci b{display:block;color:#fff;font-size:.98rem}
 .ci div span{font-size:.88rem;color:var(--muted);word-break:break-all}
+.live{font-size:.7rem;font-weight:700;color:#86efac;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.35);padding:3px 10px;border-radius:20px;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
 .soon{font-size:.7rem;font-weight:700;color:#fcd34d;background:rgba(252,211,77,.12);border:1px solid rgba(252,211,77,.3);padding:3px 10px;border-radius:20px;white-space:nowrap}
 .form-card{position:relative;padding:36px;border-radius:24px;background:linear-gradient(160deg,rgba(18,36,80,.75),rgba(8,18,42,.75));border:1px solid var(--line-2);backdrop-filter:blur(16px);box-shadow:0 40px 90px -40px rgba(0,0,0,.8)}
 .form-card h3{font-size:1.5rem;margin-bottom:6px}
@@ -375,7 +377,7 @@ footer{padding:80px 0 30px;border-top:1px solid var(--line);background:rgba(3,7,
 .fab-wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:ring 2.2s infinite}
 @keyframes ring{to{transform:scale(1.6);opacity:0}}
 .fab-wa svg{fill:#fff}
-.soon-dot{position:absolute;top:-6px;right:-6px;font-size:.6rem;font-weight:700;background:#fcd34d;color:#3b2a00;padding:2px 6px;border-radius:10px}
+.soon-dot{position:absolute;top:-6px;right:-6px;font-size:.6rem;font-weight:700;background:#22c55e;color:#04210f;padding:2px 6px;border-radius:10px}
 .ai-pop{width:290px;padding:20px;border-radius:18px;background:rgba(10,22,50,.95);border:1px solid var(--line-2);backdrop-filter:blur(16px);box-shadow:0 30px 60px -20px rgba(0,0,0,.8);opacity:0;visibility:hidden;transform:translateY(16px) scale(.94);transform-origin:bottom right;transition:.35s cubic-bezier(.2,.8,.2,1)}
 .ai-pop.show{opacity:1;visibility:visible;transform:none}
 .ah{display:flex;align-items:center;gap:10px;margin-bottom:10px}
@@ -731,7 +733,7 @@ footer{padding:80px 0 30px;border-top:1px solid var(--line);background:rgba(3,7,
           <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Daily sales reports</li>
           <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Pairs with Inventory Manager</li>
         </ul>
-        <a href="#contact" class="btn btn-ghost magnetic">Request a Demo</a>
+        <div class="btn-row"><a href="https://pos.n3thunt3r.me/" target="_blank" rel="noopener" class="btn btn-primary magnetic">View Live Site <svg class="svg-ic" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="#contact" class="btn btn-ghost magnetic">Request a Demo</a></div>
       </div>
     </div>
   </div>
@@ -862,7 +864,9 @@ footer{padding:80px 0 30px;border-top:1px solid var(--line);background:rgba(3,7,
       <h2>Your technology partner in Ghana &amp; beyond</h2>
       <p>N3thunt3r Technology is an IT infrastructure company that helps businesses, schools and institutions build software, stay secure and run smarter. We combine full-stack engineering with a strong security focus — so what we build for you is practical, well-designed and safe.</p>
       <p>Whether you need a custom application, a security review, AI automation, a complete device setup or a POS and inventory system, we handle it end-to-end. We work with clients on-site across Ghana and remotely worldwide.</p>
-      <a href="#contact" class="btn btn-primary magnetic">Work With Us</a>
+      <div class="btn-row"><a href="#contact" class="btn btn-primary magnetic">Work With Us</a>
+        <a href="https://portfolio.n3thunt3r.me/" target="_blank" rel="noopener" class="btn btn-ghost magnetic">View Portfolio <svg class="svg-ic" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+        <a href="https://www.linkedin.com/in/benedict-amankwa-991a5635b/" target="_blank" rel="noopener" class="btn btn-ghost magnetic">LinkedIn <svg class="svg-ic" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
     </div>
   </div>
 </section>
@@ -905,11 +909,11 @@ footer{padding:80px 0 30px;border-top:1px solid var(--line);background:rgba(3,7,
           <a class="ci" href="https://t.me/n3thunt3rsocial" target="_blank" rel="noopener" data-tilt data-tilt-max="6"><span class="glare"></span>
             <span class="ci-ic" style="background:#229ed9"><svg viewBox="0 0 24 24" style="fill:#fff;stroke:none"><path d="M21.9 4.3 2.9 11.6c-.9.4-.9 1.6 0 2l4.8 1.6 1.9 5.8c.2.6 1 .8 1.5.3l2.6-2.4 4.9 3.6c.6.4 1.4.1 1.6-.6l3.3-15.6c.2-.9-.7-1.7-1.6-1.4ZM9.6 14.4l9-5.7-7.5 7-1.5-1.3Z"/></svg></span>
             <div><b>Telegram</b><span>@n3thunt3rsocial</span></div></a>
-          <div class="ci">
+          <a class="ci" href="https://t.me/n3thunter_bot" target="_blank" rel="noopener" data-tilt data-tilt-max="6"><span class="glare"></span>
             <span class="ci-ic" style="background:linear-gradient(135deg,#8b5cf6,#1a56db)"><svg viewBox="0 0 24 24"><path d="M12 8V4H8M4 8v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-2M9 16v-2M15 16v-2"/></svg></span>
-            <div><b>AI Chat Assistant</b><span>Instant answers, 24/7 on our site</span></div>
-            <span class="soon">Coming soon</span>
-          </div>
+            <div><b>AI Chat Assistant</b><span>@n3thunter_bot — instant answers, 24/7</span></div>
+            <span class="live"><span class="pulse"></span>Live</span>
+          </a>
         </div>
       </div>
 
@@ -963,6 +967,8 @@ footer{padding:80px 0 30px;border-top:1px solid var(--line);background:rgba(3,7,
           <a href="https://wa.me/233594500785" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M3 21l1.6-5.8A9 9 0 1 1 8.2 19L3 21Z"/><path d="M8.5 9.5c.3 2 2 3.7 4 4l1-1.2 2 1-.5 1.5c-2 .6-5.3-1-6.8-3.5-.8-1.3-.8-2.4-.5-2.9l1.3-.4.5 1.9Z"/></svg></a>
           <a href="https://t.me/n3thunt3rsocial" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="m22 4-3 16-5-4-3 3-1-5 9-7-11 6-4-2 18-10Z"/></svg></a>
           <a href="https://github.com/benedictamankw18" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-1-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 20 5.8 4.8 4.8 0 0 0 19.9 2S18.7 1.6 16 3.5a13.4 13.4 0 0 0-7 0C6.3 1.6 5.1 2 5.1 2A4.8 4.8 0 0 0 5 5.8a5.2 5.2 0 0 0-1.5 3.7c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-1 2.6V22"/></svg></a>
+          <a href="https://www.linkedin.com/in/benedict-amankwa-991a5635b/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6ZM2 9h4v12H2zM4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></svg></a>
+          <a href="https://portfolio.n3thunt3r.me/" target="_blank" rel="noopener" aria-label="Portfolio"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></a>
           <a href="mailto:benedictamankwa18@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></a>
         </div>
       </div>
@@ -970,7 +976,7 @@ footer{padding:80px 0 30px;border-top:1px solid var(--line);background:rgba(3,7,
         <li><a href="#services">Software Development</a></li><li><a href="#services">Website Development</a></li>
         <li><a href="#security">Cybersecurity</a></li><li><a href="#services">AI Automation</a></li><li><a href="#services">Devices &amp; Hardware</a></li></ul></div>
       <div class="foot-col"><h5>Products</h5><ul>
-        <li><a href="https://inventory.n3thunt3r.me/" target="_blank" rel="noopener">Inventory Manager</a></li><li><a href="#products">N3thunt3r POS</a></li>
+        <li><a href="https://inventory.n3thunt3r.me/" target="_blank" rel="noopener">Inventory Manager</a></li><li><a href="https://pos.n3thunt3r.me/" target="_blank" rel="noopener">N3thunt3r POS</a></li><li><a href="https://t.me/n3thunter_bot" target="_blank" rel="noopener">AI Telegram Bot</a></li><li><a href="https://portfolio.n3thunt3r.me/" target="_blank" rel="noopener">Portfolio</a></li>
         <li><a href="#process">Our Process</a></li><li><a href="#about">About Us</a></li></ul></div>
       <div class="foot-col"><h5>Contact</h5><ul>
         <li><a href="tel:+233594500785">+233 59 450 0785</a></li><li><a href="mailto:benedictamankwa18@gmail.com">Email us</a></li>
@@ -985,12 +991,13 @@ footer{padding:80px 0 30px;border-top:1px solid var(--line);background:rgba(3,7,
 <!-- ===== FLOATING ACTIONS ===== -->
 <div class="fab-stack">
   <div class="ai-pop" id="aiPop">
-    <div class="ah"><span class="ab"><svg viewBox="0 0 24 24"><path d="M12 8V4H8M4 8v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-2"/></svg></span><b>AI Assistant</b><span>Soon</span></div>
-    <p>Our AI chat assistant is on the way — soon you'll get instant answers here 24/7. For now, chat with us directly:</p>
-    <a href="https://wa.me/233594500785" target="_blank" rel="noopener" class="btn btn-primary">Chat on WhatsApp</a>
+    <div class="ah"><span class="ab"><svg viewBox="0 0 24 24"><path d="M12 8V4H8M4 8v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-2"/></svg></span><b>AI Assistant</b><span style="color:#86efac;background:rgba(34,197,94,.12)">Live</span></div>
+    <p>Get instant answers 24/7 from our AI assistant on Telegram — or chat with our team directly on WhatsApp.</p>
+    <a href="https://t.me/n3thunter_bot" target="_blank" rel="noopener" class="btn btn-primary">Chat with our AI bot</a>
+    <a href="https://wa.me/233594500785" target="_blank" rel="noopener" class="btn btn-ghost" style="margin-top:8px">Chat on WhatsApp</a>
   </div>
-  <button class="fab fab-ai" id="aiBtn" aria-label="AI Assistant (coming soon)">
-    <span class="soon-dot">Soon</span>
+  <button class="fab fab-ai" id="aiBtn" aria-label="AI Assistant">
+    <span class="soon-dot">AI</span>
     <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8M4 8v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></svg>
   </button>
   <a class="fab fab-wa" href="https://wa.me/233594500785" target="_blank" rel="noopener" aria-label="WhatsApp">
